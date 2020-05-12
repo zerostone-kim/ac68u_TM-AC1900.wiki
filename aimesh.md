@@ -13,7 +13,9 @@
 putty 와 winSCP를 엽니다(winSCP 왼쪽 창은 다운받은 파일들이 들어있는 폴더로 맞춰둡니다)
  
 putty에
+
 cat /dev/mtd0 > backup_cfe.bin
+
 를 입력합니다
  
 winSCP에서 오른쪽을 새로고침해서 방금 4번에서 올린 backup_cfe.bin 파일이 있는지 확인합니다
@@ -21,8 +23,9 @@ winSCP에서 오른쪽을 새로고침해서 방금 4번에서 올린 backup_cfe
 그 backup_cfe.bin 파일을 왼쪽으로 옮깁니다
  
  
-https://cfeditor.pipeline.sh/에 들어가서
-왼쪽 Original CFE 아래의 버튼을 눌러 방금 받은 파일을 업로드하고,
+https://cfeditor.pipeline.sh/
+
+에 들어가서 왼쪽 Original CFE 아래의 버튼을 눌러 방금 받은 파일을 업로드하고,
 Source CFE 아래를 1.0.2.0 US AiMesh으로 맞춘후
 오른쪽의 Target CFE 아래에 있는 버튼을 눌러 다운로드 합니다
  
@@ -32,10 +35,15 @@ winSCP를 통해 기기로 넣어 줍니다(오른쪽으로 보냅니다)
  
  
 putty에서 다음을 차례로 입력합니다
+
 chmod u+x mtd-write
+
 ./mtd-write new_1.0.2.0_am.bin boot
+
 mtd-erase2 nvram
+
 reboot
+
  
  
  
